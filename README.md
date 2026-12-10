@@ -34,6 +34,12 @@ python main.py
 
 The agent starts the MCP server itself over stdio. Type a request, or `quit` to exit.
 
+## Tests
+
+```bash
+python -m pytest tests/ -v
+```
+
 ## Rules
 
 - Tools return `{"ok": true, "result": ...}` or `{"ok": false, "error": "..."}` and never raise.

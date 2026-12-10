@@ -29,16 +29,24 @@ async def discover_tools(client) -> list[dict]:
 
 
 async def call_tool(client, name: str, arguments: dict) -> dict:
-    """Call a tool through MCP and return its result as a dict. Transport errors become ok=False."""
+    """Call a tool through MCP and always return a dict in the tool contract format.
+
+    Covers three kinds of failure so the agent can react instead of crashing:
+    - the tool itself reports a problem      -> its own {"ok": False, "error": ...}
+    - MCP rejects the call (unknown tool,
+      missing or wrongly typed arguments)    -> {"ok": False, "error": <MCP error text>}
+    - the connection or server breaks        -> {"ok": False, "error": "tool call failed: ..."}
+    """
     try:
         result = await client.call_tool(name, arguments)
-    except Exception as exc:  # server crashed, unknown tool, bad arguments...
+    except Exception as exc:
         return {"ok": False, "error": f"tool call failed: {exc}"}
-    if getattr(result, "structured_content", None):
-        data = result.structured_content
-        return data.get("result", data) if set(data) == {"result"} else data
-    text = "".join(getattr(c, "text", "") for c in result.content)
+
+    text = "".join(getattr(c, "text", "") for c in result.content).strip()
+    if result.is_error:
+        return {"ok": False, "error": text or "tool returned an error"}
     try:
-        return json.loads(text)
+        data = json.loads(text)
     except json.JSONDecodeError:
-        return {"ok": not result.is_error, "result": text}
+        return {"ok": True, "result": text}
+    return data if isinstance(data, dict) and "ok" in data else {"ok": True, "result": data}
