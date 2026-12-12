@@ -1,0 +1,100 @@
+text,topic,sentiment
+Siparişim iki haftadır gelmedi ve kimse cevap vermiyor,complaint,negative
+Ürün kırık geldi para iadesi istiyorum,complaint,negative
+Kargo çok geç geldi hiç memnun kalmadım,complaint,negative
+Müşteri hizmetleri çok kaba davrandı,complaint,negative
+Aldığım ürün açıklamadaki gibi değil berbat,complaint,negative
+Faturamda yanlış tutar var düzeltilmesini istiyorum,complaint,negative
+Uygulama sürekli çöküyor hiç kullanılamıyor,complaint,negative
+Paketim hasarlı geldi çok sinir bozucu,complaint,negative
+İadem hâlâ hesabıma yatmadı rezalet,complaint,negative
+Yanlış beden gönderdiniz ve değişim yapılmıyor,complaint,negative
+Kurye paketi kapıya bırakıp gitti kayboldu,complaint,negative
+Ürün bir hafta içinde bozuldu kalitesiz,complaint,negative
+Kargo hızlıydı ama ürün kutusu ezikti biraz üzüldüm,complaint,negative
+Ödeme iki kez çekildi lütfen düzeltin,complaint,negative
+My order never arrived and nobody answers,complaint,negative
+The product arrived broken I want a refund,complaint,negative
+Delivery was very late I am not happy at all,complaint,negative
+Customer support was rude and unhelpful,complaint,negative
+The item is nothing like the description terrible,complaint,negative
+There is a wrong amount on my invoice please fix it,complaint,negative
+The app keeps crashing it is unusable,complaint,negative
+My package was damaged really annoying,complaint,negative
+I still have not received my refund awful service,complaint,negative
+You sent the wrong size and refuse to exchange it,complaint,negative
+The product stopped working after a week poor quality,complaint,negative
+I was charged twice please fix this,complaint,negative
+Uygulamaya karanlık mod eklenirse çok iyi olur,suggestion,positive
+Kargo takip için SMS bildirimi ekleyebilirsiniz,suggestion,neutral
+Ödeme seçeneklerine kapıda ödeme eklenmesini öneririm,suggestion,neutral
+Ürün sayfalarına daha fazla fotoğraf koyarsanız harika olur,suggestion,positive
+Bence hafta sonu da müşteri hizmetleri açık olmalı,suggestion,neutral
+Sadakat programı başlatırsanız daha çok alışveriş yaparım,suggestion,positive
+Filtrelere fiyat aralığı seçeneği eklenebilir,suggestion,neutral
+Paketlemede geri dönüştürülebilir malzeme kullanmanızı öneririm,suggestion,neutral
+Mobil uygulamada favori listesi olsa güzel olur,suggestion,positive
+Hizmetiniz harika sadece teslimat saati seçimi eklenirse mükemmel olur,suggestion,positive
+İndirim kodlarını e-posta ile göndermeniz iyi olabilir,suggestion,neutral
+It would be great to add a dark mode to the app,suggestion,positive
+You could add SMS notifications for shipment tracking,suggestion,neutral
+I suggest adding cash on delivery as a payment option,suggestion,neutral
+More photos on product pages would be wonderful,suggestion,positive
+I think customer service should also be open on weekends,suggestion,neutral
+Starting a loyalty program would make me shop more,suggestion,positive
+A price range filter could be added,suggestion,neutral
+I recommend using recyclable packaging,suggestion,neutral
+A wishlist in the mobile app would be nice,suggestion,positive
+Love your service letting me choose a delivery time would make it perfect,suggestion,positive
+Siparişim ne zaman kargoya verilir,question,neutral
+İade süresi kaç gün,question,neutral
+Yurt dışına gönderim yapıyor musunuz,question,neutral
+Kapıda ödeme seçeneği var mı,question,neutral
+Şifremi nasıl sıfırlayabilirim,question,neutral
+Bu ürünün garantisi kaç yıl,question,neutral
+Kargo ücreti ne kadar,question,neutral
+Siparişimi nasıl iptal edebilirim,question,neutral
+Mağazanız hafta sonu açık mı,question,neutral
+Bu ürün tekrar stoğa girecek mi,question,neutral
+Ürünü çok beğendim aynısından başka renk var mı,question,positive
+Harika bir alışverişti faturayı nereden indirebilirim,question,positive
+When will my order be shipped,question,neutral
+How many days do I have to return an item,question,neutral
+Do you ship internationally,question,neutral
+Is cash on delivery available,question,neutral
+How can I reset my password,question,neutral
+How long is the warranty for this product,question,neutral
+How much is the shipping fee,question,neutral
+How do I cancel my order,question,neutral
+Is your store open on weekends,question,neutral
+Will this item be back in stock,question,neutral
+I love this product does it come in other colors,question,positive
+Great shopping experience where can I download the invoice,question,positive
+Ürün harika tam beklediğim gibi teşekkürler,,positive
+Kargo çok hızlı geldi çok memnunum,,positive
+Müşteri hizmetleri çok ilgiliydi sorunumu hemen çözdü,,positive
+Kalitesi mükemmel herkese tavsiye ederim,,positive
+The product is excellent exactly what I expected thanks,,positive
+Shipping was super fast I am very satisfied,,positive
+Support was very helpful and solved my issue right away,,positive
+Amazing quality I recommend it to everyone,,positive
+Teşekkürler teslimat çok hızlıydı her şey mükemmeldi,,positive
+Siparişim zamanında geldi çok teşekkür ederim,,positive
+Paketleme çok özenliydi ürün sapasağlam geldi,,positive
+Kargo ertesi gün elimdeydi harika hizmet,,positive
+Ürün fotoğraflardaki gibi çıktı çok beğendim,,positive
+Fiyatına göre çok kaliteli kesinlikle tekrar alırım,,positive
+Destek ekibi çok nazikti her şey için teşekkürler,,positive
+Her şey sorunsuzdu ellerinize sağlık,,positive
+İade işlemim çok hızlı yapıldı teşekkür ederim,,positive
+Bu mağazadan alışveriş yapmak her zaman keyifli,,positive
+Thank you so much the delivery was fast and everything was perfect,,positive
+My order arrived on time thank you very much,,positive
+The packaging was careful and the item arrived in perfect condition,,positive
+The delivery was quick and the courier was friendly,,positive
+The product looks exactly like the photos I love it,,positive
+Great value for money I will definitely buy again,,positive
+The support team was very kind thanks for everything,,positive
+Everything went smoothly well done,,positive
+My refund was processed very quickly thank you,,positive
+Shopping here is always a pleasure,,positive
