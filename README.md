@@ -37,8 +37,14 @@ The agent starts the MCP server itself over stdio. Type a request, or `quit` to 
 ## Tests
 
 ```bash
-python -m pytest tests/ -v
+python -m pytest tests/ -v          # automated tests, no API key needed
+python tests/run_scenarios.py       # end-to-end scenarios with the real LLM (needs .env)
 ```
+
+- `tests/test_mcp_server.py`: MCP server, tool discovery, tools and MCP-level errors.
+- `tests/test_agent.py`: the agent loop and its error handling, with a scripted fake LLM and the real MCP server.
+- `tests/test_nlp_tools.py`: the NLP tools over MCP (skipped until they are registered).
+- `tests/run_scenarios.py`: runs the scenarios in `tests/scenarios.md` and writes `tests/results.md` and `tests/logs/`.
 
 ## Rules
 
