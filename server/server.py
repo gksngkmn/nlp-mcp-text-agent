@@ -10,6 +10,9 @@ Tools never raise; the agent decides what to do with an error.
 
 from mcp.server.mcpserver import MCPServer
 
+from server.tools.extract import extract_info
+from server.tools.stats import text_stats
+
 mcp = MCPServer("text-analysis")
 
 
@@ -21,7 +24,11 @@ def echo(text: str) -> dict:
     return {"ok": True, "result": text}
 
 
-# TODO(Person 2): register extract_info and text_stats from server/tools/
+# Tools written as plain functions in server/tools/ are registered here.
+# The docstring and type hints become the tool description and input schema the agent sees.
+mcp.tool()(extract_info)
+mcp.tool()(text_stats)
+
 # TODO(Person 3): register analyze_sentiment, classify_topic and compare_texts from server/tools/nlp_models.py
 
 
