@@ -11,6 +11,7 @@ Tools never raise; the agent decides what to do with an error.
 from mcp.server.mcpserver import MCPServer
 
 from server.tools.extract import extract_info
+from server.tools.nlp_models import analyze_sentiment, classify_topic, compare_texts
 from server.tools.stats import text_stats
 
 mcp = MCPServer("text-analysis")
@@ -29,7 +30,9 @@ def echo(text: str) -> dict:
 mcp.tool()(extract_info)
 mcp.tool()(text_stats)
 
-# TODO(Person 3): register analyze_sentiment, classify_topic and compare_texts from server/tools/nlp_models.py
+mcp.tool()(analyze_sentiment)
+mcp.tool()(classify_topic)
+mcp.tool()(compare_texts)
 
 
 if __name__ == "__main__":
