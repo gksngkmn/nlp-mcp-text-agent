@@ -1,0 +1,29 @@
+Scenario 2 - Single tool
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['text_stats']
+
+You> Give me word statistics and the most frequent words of this text: 'The cargo was late. The cargo was very late and the box was broken.'
+  [agent] step 1 [groq:openai/gpt-oss-120b]: text_stats(ngram=1, remove_stopwords=false, text=The cargo was late. The cargo was very late and the box w..., top_n=10) -> {"ok": true, "result": {"tokens": 14, "unique_tokens": 8, "type_token_ratio": 0.571, "sentences": 2, "avg_tokens_per_sentence": 7.0, "top_words": [["the", 3], ["was", 3], ["cargo", 2], ["late", 2], ["very", 1], ["and", 1], ["box", 1], ["broken", 1]], "top_1grams": [["the", 3], ["was", 3], ["cargo...
+  [agent] step 2 [groq:openai/gpt-oss-120b]: final answer
+Agent> **Word statistics**
+
+- Tokens (words): 14  
+- Unique tokens: 8  
+- Type‑token ratio: 0.571  
+- Sentences: 2  
+- Average tokens per sentence: 7.0  
+
+**Most frequent words (unigrams)**  
+
+| Word   | Frequency |
+|--------|-----------|
+| the    | 3 |
+| was    | 3 |
+| cargo  | 2 |
+| late   | 2 |
+| very   | 1 |
+| and    | 1 |
+| box    | 1 |
+| broken | 1 |
+
+These are the top words in the provided text.

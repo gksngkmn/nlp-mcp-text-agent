@@ -1,0 +1,12 @@
+Scenario 1 - Single tool
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['extract_info']
+
+You> Extract the e-mail addresses and phone numbers from this text: 'Write to support@shop.com or call 0212 555 44 33 before 15.01.2027.'
+  [agent] step 1 [groq:openai/gpt-oss-120b]: extract_info(text=Write to support@shop.com or call 0212 555 44 33 before 1..., types=["email", "phone"]) -> {"ok": true, "result": {"email": ["support@shop.com"], "phone": ["0212 555 44 33"]}, "total": 2}
+  [agent] step 2 [groq:openai/gpt-oss-120b]: final answer
+Agent> **E‑mail addresses:**  
+- support@shop.com  
+
+**Phone numbers:**  
+- 0212 555 44 33

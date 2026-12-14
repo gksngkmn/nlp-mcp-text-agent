@@ -1,0 +1,16 @@
+Scenario 9 - No tool needed
+LLM: groq:openai/gpt-oss-120b
+Expected tools: -
+
+You> Hi! What kind of things can you do?
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: final answer
+Agent> Hello! I can analyze text in a variety of ways, such as:
+
+- **Extracting information** like emails, URLs, dates, phone numbers, and money amounts.  
+- **Generating statistics** about a text (token count, most frequent words or n‑grams, etc.).  
+- **Detecting sentiment** (positive, neutral, or negative) for English or Turkish texts.  
+- **Classifying the purpose** of a message as a complaint, suggestion, or question.  
+- **Comparing two texts** to see how similar they are using TF‑IDF cosine similarity.
+
+Just give me the text you’d like to work with and tell me which analysis you need, and I’ll take care of the rest!

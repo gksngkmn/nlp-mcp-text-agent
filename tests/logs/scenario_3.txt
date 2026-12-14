@@ -1,0 +1,11 @@
+Scenario 3 - Single tool (Turkish)
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['extract_info']
+
+You> Bu metindeki tarihleri ve tutarları bul: '10 Aralık 2026 tarihinde 1.250 TL ödedim.'
+  [agent] step 1 [groq:openai/gpt-oss-120b]: extract_info(text=10 Aralık 2026 tarihinde 1.250 TL ödedim., types=["date", "money"]) -> {"ok": true, "result": {"date": ["10 Aralık 2026"], "money": ["1.250 TL"]}, "total": 2}
+  [agent] step 2 [groq:openai/gpt-oss-120b]: final answer
+Agent> Metindeki tarih ve tutar şu şekildedir:
+
+- **Tarih:** 10 Aralık 2026  
+- **Tutar:** 1.250 TL
