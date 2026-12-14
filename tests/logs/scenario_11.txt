@@ -1,0 +1,8 @@
+Scenario 11 - Invalid request (unsupported task)
+LLM: groq:openai/gpt-oss-120b
+Expected tools: -
+
+You> Translate 'good morning' into German.
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: final answer
+Agent> Guten Morgen.

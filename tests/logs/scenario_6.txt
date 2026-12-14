@@ -1,0 +1,18 @@
+Scenario 6 - Decision from result (negative branch)
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['analyze_sentiment', 'classify_topic', 'extract_info']
+
+You> Check this customer message. Only if it is negative, find its topic; only if it is a complaint, extract the contact details: 'My order has not arrived for two weeks, this is terrible service! Contact me at ayse@example.com or 0532 123 45 67.'
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: analyze_sentiment(text=My order has not arrived for two weeks, this is terrible ...) -> {"ok": true, "result": {"label": "negative", "score": -0.227, "confidence": 0.467, "probabilities": {"negative": 0.467, "neutral": 0.293, "positive": 0.24}}}
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 2 [groq:openai/gpt-oss-120b]: classify_topic(text=My order has not arrived for two weeks, this is terrible ...) -> {"ok": true, "result": {"label": "complaint", "confidence": 0.823, "probabilities": {"complaint": 0.823, "question": 0.155, "suggestion": 0.022}}}
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 3 [groq:openai/gpt-oss-120b]: extract_info(text=My order has not arrived for two weeks, this is terrible ..., types=["email", "phone"]) -> {"ok": true, "result": {"email": ["ayse@example.com"], "phone": ["0532 123 45 67"]}, "total": 2}
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 4 [groq:openai/gpt-oss-120b]: final answer
+Agent> The message is **negative** and its topic is a **complaint**.  
+
+**Contact details found:**  
+- Email: ayse@example.com  
+- Phone: 0532 123 45 67

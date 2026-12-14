@@ -1,0 +1,8 @@
+Scenario 10 - Invalid request (no text)
+LLM: groq:openai/gpt-oss-120b
+Expected tools: -
+
+You> Analyse the sentiment of my text.
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: final answer
+Agent> Could you please provide the text you’d like me to analyze?

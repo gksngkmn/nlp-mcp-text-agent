@@ -1,0 +1,8 @@
+Scenario 12 - Failed tool call
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['extract_info']
+
+You> Find passport numbers in this text using the 'passport' type: 'My passport is U12345678.'
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: final answer
+Agent> I’m sorry, but the `extract_info` tool only supports extracting dates, e‑mail addresses, money amounts, phone numbers, and URLs. It does not have a “passport” type, so I can’t automatically pull passport numbers from the text with the available tools. If you’d like, I can simply return the text as‑is or help you locate the passport number manually. Let me know how you’d like to proceed.

@@ -1,0 +1,9 @@
+Scenario 5 - Multiple tools
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['compare_texts']
+
+You> How similar are these two reviews? 1: 'The cargo arrived very late.' 2: 'My package was delivered too late.'
+  [agent] step 1 [groq:openai/gpt-oss-120b]: compare_texts(text1=The cargo arrived very late., text2=My package was delivered too late.) -> {"ok": true, "result": {"similarity": 0.054, "level": "low", "common_words": ["late"]}}
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 2 [groq:openai/gpt-oss-120b]: final answer
+Agent> The two reviews are only loosely related. Their TF‑IDF cosine similarity is **0.054**, which the tool classifies as a **low** similarity level. The only notable common word is “late.”

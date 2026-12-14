@@ -1,0 +1,24 @@
+Scenario 8 - Decision from result (extraction)
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['extract_info', 'text_stats']
+
+You> If this text contains an e-mail address, also give me its word statistics; otherwise just say so: 'Please reply to info@example.com, the invoice is wrong and the invoice date is wrong too.'
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: extract_info(text=Please reply to info@example.com, the invoice is wrong an..., types=["email"]) -> {"ok": true, "result": {"email": ["info@example.com"]}, "total": 1}
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 2 [groq:openai/gpt-oss-120b]: text_stats(ngram=1, remove_stopwords=true, text=Please reply to info@example.com, the invoice is wrong an..., top_n=10) -> {"ok": true, "result": {"tokens": 14, "unique_tokens": 10, "type_token_ratio": 0.714, "sentences": 1, "avg_tokens_per_sentence": 14.0, "top_words": [["invoice", 2], ["wrong", 2], ["please", 1], ["reply", 1], ["date", 1], ["too", 1]], "top_1grams": [["invoice", 2], ["wrong", 2], ["please", 1], ["r...
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 3 [groq:openai/gpt-oss-120b]: final answer
+Agent> The text contains an e‑mail address (**info@example.com**).  
+
+**Word statistics (unigrams, stop‑words removed):**  
+- Tokens: 14  
+- Unique tokens: 10  
+- Type‑token ratio: 0.714  
+- Sentences: 1  
+- Average tokens per sentence: 14.0  
+
+**Most frequent words:**  
+- “invoice” – 2 occurrences  
+- “wrong” – 2 occurrences  
+- “please”, “reply”, “date”, “too” – each 1 occurrence.

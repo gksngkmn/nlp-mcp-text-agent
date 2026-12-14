@@ -1,0 +1,10 @@
+Scenario 4 - Multiple tools
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['analyze_sentiment', 'classify_topic']
+
+You> What is the sentiment and the topic (complaint, suggestion or question) of this message: 'It would be great if you added a dark mode to the app.'
+  [agent] step 1 [groq:openai/gpt-oss-120b]: analyze_sentiment(text=It would be great if you added a dark mode to the app.) -> {"ok": true, "result": {"label": "positive", "score": 0.412, "confidence": 0.597, "probabilities": {"positive": 0.597, "neutral": 0.217, "negative": 0.185}}}
+  [agent] step 2 [groq:openai/gpt-oss-120b]: classify_topic(text=It would be great if you added a dark mode to the app.) -> {"ok": true, "result": {"label": "suggestion", "confidence": 0.988, "probabilities": {"suggestion": 0.988, "question": 0.007, "complaint": 0.005}}}
+  [agent] step 3 [groq:openai/gpt-oss-120b]: final answer
+Agent> **Sentiment:** Positive (score ≈ 0.41, confidence ≈ 0.60)  
+**Topic:** Suggestion (confidence ≈ 0.99)

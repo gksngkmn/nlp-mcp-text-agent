@@ -1,0 +1,10 @@
+Scenario 7 - Decision from result (positive branch)
+LLM: groq:openai/gpt-oss-120b
+Expected tools: ['analyze_sentiment']
+
+You> Check this customer message. Only if it is negative, find its topic; only if it is a complaint, extract the contact details: 'Thank you so much, the delivery was fast and everything was perfect! ayse@example.com'
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 1 [groq:openai/gpt-oss-120b]: analyze_sentiment(text=Thank you so much, the delivery was fast and everything w...) -> {"ok": true, "result": {"label": "positive", "score": 0.561, "confidence": 0.719, "probabilities": {"positive": 0.719, "negative": 0.158, "neutral": 0.122}}}
+  [agent] groq:openai/gpt-oss-120b rate limited, waiting 6s
+  [agent] step 2 [groq:openai/gpt-oss-120b]: final answer
+Agent> The message is positive, so there’s no need to identify a topic or extract contact details.
